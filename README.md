@@ -1,5 +1,5 @@
 # Weather Data Pipeline
-
+![tests](https://github.com/ET05-code/weather-pipeline/actions/workflows/tests.yml/badge.svg)
 A small ETL pipeline that pulls hourly weather data for five cities, cleans it
 with pandas, loads it into SQLite, and answers questions with SQL.
 
