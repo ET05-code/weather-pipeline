@@ -1,4 +1,4 @@
-"""Lesson 3: ask questions of the data with SQL."""
+"""Ask questions of the data with SQL."""
 import sqlite3
 
 import pandas as pd

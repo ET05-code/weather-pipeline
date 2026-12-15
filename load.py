@@ -1,9 +1,8 @@
-"""Lesson 3: store the clean table in a SQLite database."""
+"""Store the clean table in a SQLite database."""
 
 import os
 import sqlite3
 from pathlib import Path
-import sqlite3
 
 from transform import build_table
 

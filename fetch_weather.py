@@ -1,4 +1,4 @@
-"""Lesson 1: fetch hourly weather for a few cities from the Open-Meteo API."""
+"""Fetch hourly weather for a few cities from the Open-Meteo API."""
 import requests
 
 API_URL = "https://api.open-meteo.com/v1/forecast"

@@ -1,4 +1,4 @@
-"""Lesson 2: turn the raw API data into one clean pandas table."""
+"""Turn the raw API data into one clean pandas table."""
 import pandas as pd
 
 from fetch_weather import CITIES, fetch_city
